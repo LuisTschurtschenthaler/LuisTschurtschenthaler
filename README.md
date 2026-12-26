@@ -11,6 +11,8 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:business.luis.tschurtschenthaler@gmail.com)
 &ensp;
 [![Waidblick](https://img.shields.io/badge/🔭_Currently_building-Waidblick-58A6FF?style=flat)](https://www.waidblick.it/de)
+&ensp;
+[![Website](https://img.shields.io/badge/Website-luis.tschurtschenthaler.dev-111827?style=flat)](https://luis.tschurtschenthaler.dev)
 
 </div>
 
