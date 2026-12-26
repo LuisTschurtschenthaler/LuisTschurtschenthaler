@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:business.luis.tschurtschenthaler@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:luis@tschurtschenthaler.dev)
 &ensp;
 [![Waidblick](https://img.shields.io/badge/🔭_Currently_building-Waidblick-58A6FF?style=flat)](https://www.waidblick.it/de)
 &ensp;
@@ -120,7 +120,7 @@
 <br/>
 
 <div align="center">
-  <a href="mailto:business.luis.tschurtschenthaler@gmail.com">
+  <a href="mailto:luis@tschurtschenthaler.dev">
     <img src="https://img.shields.io/badge/Let's_work_together-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
